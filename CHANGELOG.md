@@ -2,6 +2,11 @@
 
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e as versões seguem o [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Adicionado
+- `AGENTS.md` na raiz: mapa do repositório e regras da casa para quem o desenvolve. Não entra no pacote `.skill`.
+
 ## [0.3.0] - 2026-10-28
 
 Três modos de fontes (automático, travado, só os meus), escolha das fontes externas e material próprio com licença. O comportamento padrão continua o de sempre: `automatico`.
